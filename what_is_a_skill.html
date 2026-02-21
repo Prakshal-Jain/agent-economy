@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;800&display=swap" rel="stylesheet">
+    <style>
+      .slide-container {
+        width: 1280px;
+        min-height: 720px;
+        background: #FFFFFF;
+        font-family: 'Inter', sans-serif;
+        color: #121212;
+        position: relative;
+        overflow: hidden;
+      }
+      /* Use padding-based wrapper so height follows content instead of stretching */
+      .content-wrapper {
+        position: relative;
+        padding: 80px;
+        display: block;
+        max-width: 1120px;
+        margin: 0 auto;
+      }
+      .header-text {
+        font-size: 52px;
+        font-weight: 800;
+        text-transform: uppercase;
+        letter-spacing: -1px;
+        margin-bottom: 60px; /* must keep this */
+      }
+      .highlight {
+        background: rgba(93, 63, 211, 0.2);
+        padding: 0 5px;
+      }
+      .main-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 40px; /* reduced from 80 */
+      }
+      .column-left {
+        display: flex;
+        flex-direction: column;
+        gap: 24px; /* reduced from 48 */
+      }
+      .column-right {
+        display: flex;
+        flex-direction: column;
+        gap: 16px; /* reduced from 32 */
+        border-left: 4px solid #121212;
+        padding-left: 24px; /* reduced from 48 */
+      }
+      .item-title {
+        font-size: 32px;
+        font-weight: 800;
+        color: #5D3FD3;
+        margin-bottom: 8px; /* slightly reduced */
+        text-transform: uppercase;
+      }
+      .item-desc {
+        font-size: 22px;
+        font-weight: 500;
+        line-height: 1.4;
+        color: #333333;
+      }
+      .fact-item {
+        display: flex;
+        flex-direction: column;
+      }
+      .fact-text {
+        font-size: 24px;
+        font-weight: 800;
+        color: #121212;
+        margin-bottom: 2px; /* reduced */
+      }
+      .fact-subtext {
+        font-size: 18px;
+        font-weight: 500;
+        color: #333333;
+      }
+    </style>
+</head>
+<body>
+    <div class="slide-container">
+        <div class="content-wrapper">
+            <h2 class="header-text">The Atomic Unit: <span class="highlight">What is a Skill?</span></h2>
+            <div class="main-grid">
+                <div class="column-left">
+                    <div class="analogy-item">
+                        <div class="item-title">SKILL.md</div>
+                        <div class="item-desc">The Job Description + SOPs for your AI employee. It defines exactly what needs to be done.</div>
+                    </div>
+                    <div class="analogy-item">
+                        <div class="item-title">The Agent</div>
+                        <div class="item-desc">The employee who reads the skill and gets to work. It executes the instructions 24/7.</div>
+                    </div>
+                </div>
+                <div class="column-right">
+                    <div class="fact-item">
+                        <span class="fact-text">5,700+ Skills</span>
+                        <span class="fact-subtext">Already exist on ClawHub.com. No need to start from scratch.</span>
+                    </div>
+                    <div class="fact-item">
+                        <span class="fact-text">Zero Code</span>
+                        <span class="fact-subtext">Write instructions in plain English. If you can explain it, you can build it.</span>
+                    </div>
+                    <div class="fact-item">
+                        <span class="fact-text">Portable IP</span>
+                        <span class="fact-subtext">Your SKILL.md is your intellectual property. Sell it or license it.</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

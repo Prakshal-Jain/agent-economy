@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;800&family=Fira+Code:wght@500&display=swap" rel="stylesheet">
+    <style>
+      body { margin: 0; }
+      .slide-container {
+        width: 1280px;
+        min-height: 720px;
+        background: #FFFFFF;
+        font-family: 'Inter', sans-serif;
+        color: #121212;
+        position: relative;
+        overflow: hidden;
+      }
+      .content-wrapper {
+        position: absolute;
+        left: 80px;
+        top: 80px;
+        right: 80px;
+        bottom: 80px;
+        display: flex;
+        flex-direction: column;
+      }
+      .header-text {
+        font-size: 52px;
+        font-weight: 800;
+        text-transform: uppercase;
+        letter-spacing: -1px;
+        margin-bottom: 40px;
+      }
+      .highlight {
+        background: rgba(93, 63, 211, 0.2);
+        padding: 0 5px;
+      }
+      .steps-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 32px; /* reduced from 40 to save vertical space */
+        flex-grow: 1;
+      }
+      .step-card {
+        display: flex;
+        flex-direction: column;
+      }
+      .step-title {
+        font-size: 24px;
+        font-weight: 800;
+        color: #5D3FD3;
+        margin-bottom: 12px;
+        text-transform: uppercase;
+      }
+      .terminal-mini {
+        background: #121212;
+        color: #FFFFFF;
+        padding: 20px;
+        font-family: 'Fira Code', monospace;
+        font-size: 18px;
+        line-height: 1.4;
+      }
+      .terminal-cursor {
+        color: #5D3FD3;
+        margin-right: 10px;
+      }
+      .step-desc {
+        font-size: 16px;
+        font-weight: 500;
+        color: #333333;
+        margin-top: 10px;
+      }
+    </style>
+</head>
+<body>
+    <div class="slide-container">
+        <div class="content-wrapper">
+            <h2 class="header-text">Step 3: Get It <span class="highlight">Running Locally</span></h2>
+            <div class="steps-grid">
+                <div class="step-card">
+                    <div class="step-title">01. Create Skill Folder</div>
+                    <div class="terminal-mini">
+                        <span class="terminal-cursor">$</span> mkdir -p ~/.openclaw/workspace/skills/my-skill
+                    </div>
+                </div>
+                <div class="step-card">
+                    <div class="step-title">02. Save Your SKILL.md</div>
+                    <div class="terminal-mini">
+                        <span class="terminal-cursor">$</span> nano ~/.openclaw/workspace/skills/my-skill/SKILL.md
+                    </div>
+                    <div class="step-desc">Paste your AI-generated content here and save.</div>
+                </div>
+                <div class="step-card">
+                    <div class="step-title">03. Restart Gateway</div>
+                    <div class="terminal-mini">
+                        <span class="terminal-cursor">$</span> openclaw gateway restart
+                    </div>
+                </div>
+                <div class="step-card">
+                    <div class="step-title">04. Verify &amp; Run</div>
+                    <div class="terminal-mini">
+                        <span class="terminal-cursor">$</span> openclaw skills list<br>
+                        <span class="terminal-cursor">$</span> openclaw dashboard
+                    </div>
+                    <div class="step-desc">Your skill should appear as: <strong>ready ✅</strong></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

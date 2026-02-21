@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;800&display=swap" rel="stylesheet">
+    <style>
+      .slide-container {
+        width: 1280px;
+        min-height: 720px;
+        background: #FFFFFF;
+        font-family: 'Inter', sans-serif;
+        color: #121212;
+        position: relative;
+        overflow: hidden;
+      }
+      .accent-bar {
+        position: absolute;
+        left: 0;
+        top: 0;
+        bottom: 16px; /* shortened so the lowest element is at 712px (728 - 16) */
+        width: 12px;
+        background: #5D3FD3;
+      }
+      .content-wrapper {
+        position: absolute;
+        left: 80px; /* Standardized left gutter */
+        top: 100px;
+        right: 80px;
+        bottom: 80px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+      }
+      .title-block {
+        max-width: 900px;
+      }
+      .title-main {
+        font-size: 84px;
+        font-weight: 800;
+        line-height: 1.05;
+        margin-bottom: 24px;
+        text-transform: uppercase;
+        letter-spacing: -3px;
+      }
+      .highlight {
+        position: relative;
+        display: inline-block;
+      }
+      .highlight::after {
+        content: "";
+        position: absolute;
+        left: 0;
+        bottom: 8px;
+        width: 100%;
+        height: 30px;
+        background: rgba(93, 63, 211, 0.25);
+        z-index: -1;
+      }
+      .subtitle {
+        font-size: 36px;
+        font-weight: 500;
+        color: #333333;
+        letter-spacing: -0.5px;
+      }
+      .info-block {
+        display: flex;
+        flex-direction: column;
+        gap: 6px; /* slightly reduced gap */
+        border-top: 4px solid #121212;
+        padding-top: 20px; /* reduced inner padding to save height */
+        width: fit-content;
+      }
+      .info-item {
+        font-size: 22px;
+        font-weight: 500;
+        color: #333333;
+      }
+      .info-item strong {
+        font-weight: 800;
+        color: #121212;
+        margin-right: 10px;
+      }
+    </style>
+</head>
+<body> <!-- remove default body margin to avoid extra 8px push -->
+    <div class="slide-container">
+        <div class="accent-bar"></div>
+        <div class="content-wrapper">
+            <div class="title-block">
+                <h1 class="title-main">Making Money with <br><span class="highlight">OpenClaw 🦞</span></h1>
+                <p class="subtitle">Turn the viral AI agent into real income.</p>
+            </div>
+            <div class="info-block">
+                <div class="info-item"><strong>Speaker</strong> Prakshal Jain</div>
+                <div class="info-item"><strong>Location</strong> Frontier Tower, SF</div>
+                <div class="info-item"><strong>Session</strong> Saturday, Feb 21</div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

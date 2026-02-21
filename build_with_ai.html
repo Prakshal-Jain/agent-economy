@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;800&family=Fira+Code:wght@500&display=swap" rel="stylesheet">
+    <style>
+      .slide-container {
+        width: 1280px;
+        min-height: 720px;
+        background: #FFFFFF;
+        font-family: 'Inter', sans-serif;
+        color: #121212;
+        position: relative;
+        overflow: hidden;
+      }
+      .content-wrapper {
+        position: absolute;
+        left: 80px;
+        top: 80px;
+        right: 80px;
+        bottom: 80px;
+        display: flex;
+        flex-direction: column;
+      }
+      .header-text {
+        font-size: 52px;
+        font-weight: 800;
+        text-transform: uppercase;
+        letter-spacing: -1px;
+        margin-bottom: 24px; /* reduced from 40 */
+      }
+      .highlight {
+        background: rgba(93, 63, 211, 0.2);
+        padding: 0 5px;
+      }
+      .main-grid {
+        display: grid;
+        grid-template-columns: 2fr 1fr;
+        gap: 40px; /* reduced from 60 */
+        flex-grow: 1;
+      }
+      .prompt-box {
+        background: #F4F4F4;
+        border-left: 8px solid #5D3FD3;
+        padding: 24px; /* reduced from 40 */
+        font-family: 'Fira Code', monospace;
+        font-size: 18px;
+        line-height: 1.5;
+        color: #333333;
+      }
+      .prompt-placeholder {
+        color: #5D3FD3;
+        font-weight: 800;
+      }
+      .tips-container {
+        display: flex;
+        flex-direction: column;
+        gap: 16px; /* reduced from 32 */
+        justify-content: flex-start;
+      }
+      .tip-item {
+        border-top: 4px solid #121212;
+        padding-top: 8px; /* reduced from 16 */
+      }
+      .tip-title {
+        font-size: 22px;
+        font-weight: 800;
+        color: #121212;
+        margin-bottom: 8px;
+        text-transform: uppercase;
+      }
+      .tip-desc {
+        font-size: 16px;
+        font-weight: 500;
+        line-height: 1.4;
+        color: #333333;
+      }
+    </style>
+</head>
+<body>
+    <div class="slide-container">
+        <div class="content-wrapper">
+            <h2 class="header-text">Step 2: Build Your <span class="highlight">Skill with AI</span></h2>
+            <div class="main-grid">
+                <div class="prompt-box">
+                    I want to create an OpenClaw SKILL.md file.<br><br>
+                    Here is the Upwork job description I want to automate:<br>
+                    <span class="prompt-placeholder">[PASTE YOUR JOB DESCRIPTION HERE]</span><br><br>
+                    Please generate a complete SKILL.md with YAML frontmatter, metadata requirements, and step-by-step agent instructions.<br><br>
+                    The skill should <span class="prompt-placeholder">[describe what you want in plain English]</span>.
+                </div>
+                <div class="tips-container">
+                    <div class="tip-item">
+                        <div class="tip-title">Be Specific</div>
+                        <div class="tip-desc">Paste the exact job text. The more context, the better the skill.</div>
+                    </div>
+                    <div class="tip-item">
+                        <div class="tip-title">Define Output</div>
+                        <div class="tip-desc">Specify if you want a CSV, Email, or a Telegram notification.</div>
+                    </div>
+                    <div class="tip-item">
+                        <div class="tip-title">Iterate</div>
+                        <div class="tip-desc">Run it, find the bugs, and ask the AI to fix the instructions.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

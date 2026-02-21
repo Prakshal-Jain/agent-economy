@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;800&family=Fira+Code:wght@500&display=swap" rel="stylesheet">
+    <style>
+      .slide-container {
+        width: 1280px;
+        min-height: 720px;
+        background: #FFFFFF;
+        font-family: 'Inter', sans-serif;
+        color: #121212;
+        position: relative;
+        overflow: hidden;
+      }
+      .content-wrapper {
+        position: absolute;
+        left: 80px;
+        top: 60px; /* keep upper padding for title */
+        right: 80px;
+        bottom: 60px;
+        display: flex;
+        flex-direction: column;
+      }
+      .header-text {
+        font-size: 48px;
+        font-weight: 800;
+        text-transform: uppercase;
+        letter-spacing: -1px;
+        margin-bottom: 12px; /* reduced to save space */
+        line-height: 1.1;
+      }
+      .highlight {
+        background: rgba(93, 63, 211, 0.2);
+        padding: 0 5px;
+      }
+      /* two-column checklist to reduce vertical height */
+      .checklist-container {
+        display: flex;
+        gap: 28px;
+        align-items: flex-start;
+      }
+      .check-column {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        gap: 8px; /* shrink inner gap */
+      }
+      .check-item {
+        display: flex;
+        align-items: center;
+        font-size: 22px;
+        font-weight: 500;
+        line-height: 1.2;
+        gap: 12px;
+      }
+      .check-number {
+        font-weight: 800;
+        color: #5D3FD3;
+        min-width: 32px;
+      }
+      .code-inline {
+        font-family: 'Fira Code', monospace;
+        background: #F0F0F0;
+        padding: 2px 8px;
+        font-size: 18px;
+        font-weight: 500;
+        color: #121212;
+        white-space: nowrap;
+      }
+      .footer-note {
+        font-size: 18px;
+        font-weight: 800;
+        color: #5D3FD3;
+        border-top: 2px solid #121212;
+        padding-top: 10px;
+        text-transform: uppercase;
+        margin-top: 14px;
+      }
+      .path-fix {
+        font-size: 14px;
+        color: #666;
+        margin-top: 4px;
+        display: block;
+        font-weight: 500;
+      }
+    </style>
+</head>
+<body>
+    <div class="slide-container">
+        <div class="content-wrapper">
+            <h2 class="header-text">Checkpoint: Is Your <br><span class="highlight">Agent Breathing?</span></h2>
+            <div class="checklist-container">
+                <div class="check-column">
+                    <div class="check-item">
+                        <span class="check-number">01</span>
+                        <span>Run Onboarding: <span class="code-inline">openclaw onboard --install-daemon</span></span>
+                    </div>
+                    <div class="check-item">
+                        <span class="check-number">02</span>
+                        <span>Verify Health: <span class="code-inline">openclaw health</span> · <span class="code-inline">openclaw status</span></span>
+                    </div>
+                </div>
+                <div class="check-column">
+                    <div class="check-item">
+                        <span class="check-number">03</span>
+                        <span>Open Dashboard: <span class="code-inline">openclaw dashboard</span></span>
+                    </div>
+                    <div class="check-item">
+                        <span class="check-number">04</span>
+                        <span>Store Gateway: <span class="code-inline">openclaw gateway store</span></span>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-note">
+                "Command not found"? Your PATH might be missing the global npm bin.
+                <span class="path-fix">Fix: export PATH="$(npm prefix -g)/bin:$PATH"</span>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

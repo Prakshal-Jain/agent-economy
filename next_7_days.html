@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;800&display=swap" rel="stylesheet">
+    <style>
+      .slide-container {
+        width: 1280px;
+        min-height: 720px;
+        background: #FFFFFF;
+        font-family: 'Inter', sans-serif;
+        color: #121212;
+        position: relative;
+        overflow: hidden;
+      }
+      .content-wrapper {
+        position: absolute;
+        left: 80px;
+        top: 80px;
+        right: 80px;
+        bottom: 80px;
+        display: flex;
+        flex-direction: column;
+      }
+      .header-text {
+        font-size: 52px;
+        font-weight: 800;
+        text-transform: uppercase;
+        letter-spacing: -1px;
+        margin-bottom: 30px;
+      }
+      .highlight {
+        background: rgba(93, 63, 211, 0.2);
+        padding: 0 5px;
+      }
+      .main-grid {
+        display: grid;
+        grid-template-columns: 1.5fr 1fr;
+        gap: 40px;
+        flex-grow: 1;
+      }
+      .timeline-container {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+      }
+      .timeline-item {
+        display: flex;
+        gap: 32px;
+      }
+      .timeline-day {
+        font-size: 20px;
+        font-weight: 800;
+        color: #5D3FD3;
+        min-width: 120px;
+        text-transform: uppercase;
+      }
+      .timeline-content {
+        font-size: 18px;
+        font-weight: 500;
+        color: #333333;
+        line-height: 1.4;
+      }
+      .resources-container {
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+        border-left: 4px solid #121212;
+        padding-left: 32px;
+      }
+      .resource-title {
+        font-size: 24px;
+        font-weight: 800;
+        margin-bottom: 6px;
+        text-transform: uppercase;
+      }
+      .resource-link {
+        font-size: 28px;
+        font-weight: 800;
+        color: #121212;
+        display: block;
+        text-decoration: none;
+        margin-bottom: 8px;
+      }
+      .resource-link span {
+        color: #5D3FD3;
+      }
+      .footer-note {
+        font-size: 24px;
+        font-weight: 800;
+        color: #121212;
+        border-top: 2px solid #121212;
+        padding-top: 12px;
+        margin-top: 20px;
+        text-transform: uppercase;
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-end;
+      }
+      .made-with {
+        font-size: 14px;
+        color: #5D3FD3;
+        font-weight: 800;
+        letter-spacing: 1px;
+      }
+    </style>
+</head>
+<body><div class="slide-container">
+        <div class="content-wrapper">
+            <h2 class="header-text">Your Next <span class="highlight">7 Days</span></h2>
+            <div class="main-grid">
+                <div class="timeline-container">
+                    <div class="timeline-item">
+                        <div class="timeline-day">Tonight</div>
+                        <div class="timeline-content">Install OpenClaw. Build your first skill. Test it locally.</div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-day">Tomorrow</div>
+                        <div class="timeline-content">Deploy on ClawdBody. Get your agent running 24/7.</div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-day">Day 3-5</div>
+                        <div class="timeline-content">Find 3 Upwork jobs. Bid using your agent's capabilities.</div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-day">Day 7</div>
+                        <div class="timeline-content">Close your first client. Deliver results using your agent.</div>
+                    </div>
+                </div>
+                <div class="resources-container">
+                    <div>
+                        <div class="resource-title">Resources</div>
+                        <a href="#" class="resource-link">openclaw<span>.ai</span></a>
+                        <a href="#" class="resource-link">clawdbody<span>.com</span></a>
+                    </div>
+                    <div>
+                        <div class="resource-title">Contact</div>
+                        <div class="timeline-content">prakshaljain422@gmail.com</div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-note">
+                <span>The agent economy waits for no one. Start now.</span>
+</div>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,23 @@
+{
+  "name": "openclaw-workshop-presentation",
+  "version": "1.0.0",
+  "description": "Making Money with OpenClaw - Interactive Workshop Presentation",
+  "private": true,
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "keywords": [
+    "openclaw",
+    "workshop",
+    "presentation",
+    "ai-agents"
+  ],
+  "author": "Prakshal Jain",
+  "license": "MIT",
+  "engines": {
+    "node": "22.x"
+  }
+}

@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;800&family=Fira+Code:wght@500&display=swap" rel="stylesheet">
+    <style>
+      /* remove default body gap and nudge the slide up slightly so the page bottom is <720px */
+      body { margin: 0; }
+      .slide-container {
+        width: 1280px;
+        min-height: 720px; /* keep as required */
+        background: #FFFFFF;
+        font-family: 'Inter', sans-serif;
+        color: #121212;
+        position: relative;
+        top: -9px; /* shift up to make overall page shorter than 720px */
+        overflow: hidden;
+      }
+      .content-wrapper {
+        position: absolute;
+        left: 80px;
+        top: 64px;   /* shrink inner padding (Method 1) */
+        right: 80px;
+        bottom: 64px; /* shrink inner padding */
+        display: flex;
+        flex-direction: column;
+      }
+      .header-text {
+        font-size: 52px;
+        font-weight: 800;
+        text-transform: uppercase;
+        letter-spacing: -1px;
+        margin-bottom: 40px;
+      }
+      .highlight {
+        background: rgba(93, 63, 211, 0.2);
+        padding: 0 5px;
+      }
+      .main-grid {
+        display: grid;
+        grid-template-columns: 1.5fr 1fr;
+        gap: 40px; /* tightened spacing */
+        flex-grow: 1;
+      }
+      .code-block {
+        background: #121212;
+        color: #FFFFFF;
+        padding: 32px; /* reduced padding */
+        font-family: 'Fira Code', monospace;
+        font-size: 20px;
+        line-height: 1.5;
+      }
+      .code-comment {
+        color: #5D3FD3;
+        font-weight: 800;
+      }
+      .notes-container {
+        display: flex;
+        flex-direction: column;
+        gap: 24px; /* reduced gap */
+        justify-content: center;
+      }
+      .note-item {
+        border-left: 4px solid #5D3FD3;
+        padding-left: 20px;
+      }
+      .note-title {
+        font-size: 24px;
+        font-weight: 800;
+        color: #121212;
+        margin-bottom: 8px;
+        text-transform: uppercase;
+      }
+      .note-desc {
+        font-size: 18px;
+        font-weight: 500;
+        line-height: 1.4;
+        color: #333333;
+      }
+    </style>
+</head>
+<body>
+    <div class="slide-container">
+        <div class="content-wrapper">
+            <h2 class="header-text">Anatomy of a <span class="highlight">Money-Making Skill</span></h2>
+            <div class="main-grid">
+                <div class="code-block">
+<span class="code-comment">---</span>
+name: lead-qualifier
+description: Qualifies B2B leads
+version: 1.0.0
+metadata:
+  openclaw:
+    requires:
+      env: [ANTHROPIC_API_KEY]
+<span class="code-comment">---</span>
+
+# What to do
+1. Search LinkedIn for [Company]
+2. Find the Head of Sales
+3. Draft a personalized pitch
+4. Save to leads.csv
+                </div>
+                <div class="notes-container">
+                    <div class="note-item">
+                        <div class="note-title">YAML Frontmatter</div>
+                        <div class="note-desc">The "ID Card" of your skill. Tells the agent what it is and what keys it needs.</div>
+                    </div>
+                    <div class="note-item">
+                        <div class="note-title">Plain English</div>
+                        <div class="note-desc">No complex code. Just step-by-step instructions for the AI to follow.</div>
+                    </div>
+                    <div class="note-item">
+                        <div class="note-title">AI-Powered</div>
+                        <div class="note-desc">You describe the job. AI writes the instructions. You keep the profit.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

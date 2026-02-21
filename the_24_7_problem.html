@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;800&display=swap" rel="stylesheet">
+    <style>
+      body { margin: 0; }
+      .slide-container {
+        width: 1280px;
+        min-height: 720px;
+        background: #FFFFFF;
+        font-family: 'Inter', sans-serif;
+        color: #121212;
+        position: relative;
+        overflow: hidden;
+      }
+      .content-wrapper {
+        position: absolute;
+        left: 80px;
+        top: 80px;
+        right: 80px;
+        bottom: 80px;
+        display: flex;
+        flex-direction: column;
+      }
+      .header-text {
+        font-size: 52px;
+        font-weight: 800;
+        text-transform: uppercase;
+        letter-spacing: -1px;
+        margin-bottom: 52px; /* reduced to pull content up */
+      }
+      .highlight {
+        background: rgba(93, 63, 211, 0.2);
+        padding: 0 5px;
+      }
+      .main-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 80px;
+        flex-grow: 1;
+      }
+      .column-left {
+        display: flex;
+        flex-direction: column;
+        gap: 24px;
+      }
+      .column-right {
+        display: flex;
+        flex-direction: column;
+        gap: 24px;
+        border-left: 4px solid #121212;
+        padding-left: 48px;
+      }
+      .col-title {
+        font-size: 28px;
+        font-weight: 800;
+        margin-bottom: 12px;
+        text-transform: uppercase;
+      }
+      .problem-title { color: #121212; }
+      .solution-title { color: #5D3FD3; }
+      .list-item {
+        font-size: 20px;
+        font-weight: 500;
+        line-height: 1.4;
+        color: #333333;
+        display: flex;
+        align-items: flex-start;
+      }
+      .list-item::before {
+        content: "—";
+        margin-right: 15px;
+        font-weight: 800;
+        color: #5D3FD3;
+      }
+      .footer-note {
+        font-size: 24px;
+        font-weight: 800;
+        color: #5D3FD3;
+        border-top: 2px solid #121212;
+        padding-top: 24px;
+        margin-top: 40px;
+        text-transform: uppercase;
+      }
+    </style>
+</head>
+<body>
+    <div class="slide-container">
+        <div class="content-wrapper">
+            <h2 class="header-text">The 24/7 Problem vs. <span class="highlight">ClawdBody</span></h2>
+            <div class="main-grid">
+                <div class="column-left">
+                    <div class="col-title problem-title">Running Locally</div>
+                    <div class="list-item">Agent stops when your laptop closes.</div>
+                    <div class="list-item">Uptime = however long your battery lasts.</div>
+                    <div class="list-item">Competes with your other apps for RAM.</div>
+                    <div class="list-item">No fixed IP for webhooks or triggers.</div>
+                </div>
+                <div class="column-right">
+                    <div class="col-title solution-title">ClawdBody Cloud</div>
+                    <div class="list-item">Runs 24/7, even while you sleep.</div>
+                    <div class="list-item">Isolated from your personal machine.</div>
+                    <div class="list-item">Dedicated compute, zero conflicts.</div>
+                    <div class="list-item">One-click deploy to a fixed URL.</div>
+                </div>
+            </div>
+            <div class="footer-note">
+                If your agent isn't running, you aren't earning.
+            </div>
+        </div>
+    </div>
+</body>
+</html>

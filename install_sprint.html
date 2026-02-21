@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;800&family=Fira+Code:wght@500&display=swap" rel="stylesheet">
+    <style>
+      html,body{height:100%;margin:0;padding:0}
+      .slide-container {
+        width: 1280px;
+        min-height: 720px;
+        background: #FFFFFF;
+        font-family: 'Inter', sans-serif;
+        color: #121212;
+        position: relative;
+        overflow: hidden;
+      }
+      .content-wrapper {
+        position: absolute;
+        left: 80px;
+        top: 80px;
+        right: 80px;
+        bottom: 80px;
+        display: flex;
+        flex-direction: column;
+      }
+      .header-text {
+        font-size: 52px;
+        font-weight: 800;
+        text-transform: uppercase;
+        letter-spacing: -1px;
+        margin-bottom: 18px; /* reduced spacing */
+      }
+      .highlight {
+        background: rgba(93, 63, 211, 0.2);
+        padding: 0 5px;
+      }
+      .terminal-section {
+        display: flex;
+        flex-direction: column;
+        gap: 12px; /* tightened */
+        margin-bottom: 24px; /* tightened */
+      }
+      .terminal-block {
+        background: #121212;
+        color: #FFFFFF;
+        padding: 18px; /* tightened */
+        font-family: 'Fira Code', monospace;
+        font-size: 20px;
+        line-height: 1.4;
+        border-left: 8px solid #5D3FD3;
+      }
+      .terminal-label {
+        font-size: 14px;
+        font-weight: 800;
+        color: #5D3FD3;
+        text-transform: uppercase;
+        margin-bottom: 6px;
+        letter-spacing: 1px;
+      }
+      .terminal-cursor {
+        color: #5D3FD3;
+        margin-right: 10px;
+      }
+      .prereq-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 24px; /* tightened */
+        border-top: 4px solid #121212;
+        padding-top: 18px;
+      }
+      .prereq-item {
+        font-size: 18px;
+        font-weight: 500;
+        line-height: 1.4;
+        color: #333333;
+      }
+      .prereq-item strong {
+        font-weight: 800;
+        color: #121212;
+        display: block;
+        margin-bottom: 4px;
+        text-transform: uppercase;
+      }
+    </style>
+</head>
+<body><div class="slide-container">
+        <div class="content-wrapper">
+            <h2 class="header-text"><span style="background-color: rgba(93, 63, 211, 0.2)">InstalLATION&nbsp; STEPS</span></h2>
+            <div class="terminal-section">
+                <div>
+                    <div class="terminal-label">Mac / Linux (Recommended)</div>
+                    <div class="terminal-block">
+                        <span class="terminal-cursor">$</span> curl -fsSL https://openclaw.bot/install.sh | bash
+                    </div>
+                </div>
+                <div>
+                    <div class="terminal-label">Windows (PowerShell)</div>
+                    <div class="terminal-block">
+                        <span class="terminal-cursor">&gt;</span> iwr -useb https://openclaw.ai/install.ps1 | iex
+                    </div>
+                </div>
+            </div>
+            <div class="prereq-grid">
+                <div class="prereq-item">
+                    <strong>Prerequisites</strong> Node.js 22 or newer is required. Use WSL2 on Windows for best results.
+                </div>
+                <div class="prereq-item"><span style="color: #7030a0"><strong>Direct Install</strong></span> Already have Node 22+? Run: <br>npm install -g openclaw@latest</div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

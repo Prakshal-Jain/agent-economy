@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;800&display=swap" rel="stylesheet">
+    <style>
+      html, body { height: 100%; margin: 0; }
+      .slide-container {
+        width: 1280px;
+        min-height: 720px;
+        background: #FFFFFF;
+        font-family: 'Inter', sans-serif;
+        color: #121212;
+        position: relative;
+        overflow: hidden;
+      }
+      .content-wrapper {
+        position: absolute;
+        left: 80px;
+        top: 80px;
+        right: 80px;
+        bottom: 80px;
+        display: flex;
+        flex-direction: column;
+      }
+      .header-text {
+        font-size: 52px;
+        font-weight: 800;
+        text-transform: uppercase;
+        letter-spacing: -1px;
+        margin-bottom: 32px; /* reduced from 40 */
+      }
+      .highlight {
+        background: rgba(93, 63, 211, 0.2);
+        padding: 0 5px;
+      }
+      .examples-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 28px; /* reduced from 40 */
+        margin-bottom: 36px; /* reduced from 60 */
+      }
+      .example-card {
+        border-top: 4px solid #121212;
+        padding-top: 12px; /* reduced from 16 */
+      }
+      .example-title {
+        font-size: 24px;
+        font-weight: 800;
+        color: #5D3FD3;
+        margin-bottom: 8px;
+        text-transform: uppercase;
+      }
+      .example-desc {
+        font-size: 18px;
+        font-weight: 500;
+        line-height: 1.4;
+        color: #333333;
+      }
+      .task-box {
+        background: #121212;
+        color: #FFFFFF;
+        padding: 32px; /* reduced from 40 */
+        flex-grow: 1;
+      }
+      .task-title {
+        font-size: 32px;
+        font-weight: 800;
+        text-transform: uppercase;
+        margin-bottom: 16px; /* reduced from 20 */
+        color: #5D3FD3;
+      }
+      .task-list {
+        font-size: 24px;
+        font-weight: 500;
+        line-height: 1.6;
+      }
+      .task-list span {
+        color: #FFFFFF;
+        font-weight: 800;
+        border-bottom: 2px solid #5D3FD3;
+      }
+    </style>
+</head>
+<body>
+    <div class="slide-container">
+        <div class="content-wrapper">
+            <h2 class="header-text">Step 1: Find a <span class="highlight">Job to Automate</span></h2>
+            <div class="examples-grid">
+                <div class="example-card">
+                    <div class="example-title">Email Outreach</div>
+                    <div class="example-desc">"Find leads and send cold emails." Agent scrapes, writes, and sends.</div>
+                </div>
+                <div class="example-card">
+                    <div class="example-title">Research</div>
+                    <div class="example-desc">"Research 20 companies, fill a spreadsheet." Agent browses and formats.</div>
+                </div>
+                <div class="example-card">
+                    <div class="example-title">Data Entry</div>
+                    <div class="example-desc">"Scrape prices daily and alert me." Agent monitors, logs, and notifies.</div>
+                </div>
+            </div>
+            <div class="task-box">
+                <div class="task-title">Your Task (5 Minutes)</div>
+                <div class="task-list">
+                    1. Go to <span>Upwork.com</span><br>
+                    2. Search for a repetitive task you know how to do<br>
+                    3. <span>Copy the job description</span> — you'll paste it into AI next
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
